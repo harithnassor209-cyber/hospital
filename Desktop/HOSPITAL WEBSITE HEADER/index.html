@@ -1,0 +1,130 @@
+<!--
+Full Name: Harith Nassor Ali
+Registration Number: 24BIT011
+Question Number: 27
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hospital - Book Appointment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-top">
+      <div class="brand">
+        <!-- Upload your image inside assets/images folder -->
+        <img src="assets/images/hospital-logo.png" alt="Hospital Logo" class="logo">
+        <div class="brand-text">
+          <h1 class="hospital-name">St. Mercy General Hospital</h1>
+          <p class="tagline">Compassionate Care, Advanced Medicine</p>
+        </div>
+      </div>
+
+      <div class="header-utilities">
+        <div class="emergency">
+          <span class="emergency-label">Emergency</span>
+          <a href="tel:+254700000000" class="emergency-phone">+255 717696354</a>
+        </div>
+
+        <form class="lang-select" aria-label="Language selector">
+          <label for="lang" class="sr-only">Choose language</label>
+          <select id="lang" name="language" aria-label="Language">
+            <option value="en">English</option>
+            <option value="sw">Kiswahili</option>
+          </select>
+        </form>
+      </div>
+    </div>
+
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#appointments">Appointments</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-outline" href="#appointments">Request Info</a>
+        <a class="btn-primary" href="#book" title="Book Appointment">Book Appointment</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h2>Quality care when you need it most</h2>
+        <p>We provide 24/7 emergency services, specialist consultations, and patient-centered care.</p>
+        <p class="hero-cta">
+          <a class="btn-primary large" href="#book">Book an Appointment</a>
+          <a class="btn-outline" href="https://www.who.int" target="_blank" rel="noopener noreferrer">Learn More</a>
+        </p>
+      </div>
+
+      <figure class="hero-image" aria-hidden="false">
+        <!-- Upload your image inside assets/images folder -->
+        <img src="assets/images/doctor-team.jpg" alt="Professional Doctors Team">
+        <figcaption class="sr-only">Professional doctors team</figcaption>
+      </figure>
+    </section>
+
+    <section id="services" class="services">
+      <header class="section-header">
+        <h3>Our Key Services</h3>
+        <p>Comprehensive services to support your health and wellbeing.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <h4>Emergency Care</h4>
+          <p>Immediate treatment from skilled emergency physicians.</p>
+          <a href="#appointments" class="card-link">Learn more</a>
+        </article>
+
+        <article class="card">
+          <h4>Outpatient Clinics</h4>
+          <p>Specialist clinics for a wide range of conditions.</p>
+          <a href="#doctors" class="card-link">View doctors</a>
+        </article>
+
+        <article class="card">
+          <h4>Diagnostic Services</h4>
+          <p>Advanced imaging and laboratory services.</p>
+          <a href="#departments" class="card-link">See departments</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="book" class="book-section">
+      <header class="section-header">
+        <h3>Book an Appointment</h3>
+        <p>Call us or use the online form to schedule your visit.</p>
+      </header>
+
+      <article class="book-card">
+        <h4>Quick Call</h4>
+        <p>Speak with our scheduling team for quickest service.</p>
+        <a class="btn-primary" href="tel:+254700000000">Call +255 717696354</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p>Harith Nassor Ali · 24BIT011 · Question 27</p>
+      <p><a href="https://www.who.int" target="_blank" rel="noopener noreferrer">World Health Organization</a></p>
+    </div>
+  </footer>
+</body>
+</html>
