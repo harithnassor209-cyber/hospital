@@ -1,17 +1,13 @@
-/*
+
 Full Name: Harith Nassor Ali
 Registration Number: 24BIT011
 Question Number: 27
-*/
 
-/* Upload your image inside assets/images folder */
-
-/* CSS Variables */
 :root{
   --color-bg: #f6f9fb;
   --color-surface: #ffffff;
-  --color-primary: #0b7ca1; /* teal-blue */
-  --color-accent: #ff6b6b;  /* soft red accent for CTAs */
+  --color-primary: #0b7ca1; 
+  --color-accent: #ff6b6b;  
   --color-muted: #6b7280;
   --color-heading: #0b2b3a;
   --radius: 12px;
@@ -23,7 +19,7 @@ Question Number: 27
   --focus-outline: 3px solid rgba(11,124,161,0.18);
 }
 
-/* Global Reset & Base */
+
 * { box-sizing: border-box; }
 html,body{ height:100%; }
 body{
@@ -39,14 +35,11 @@ body{
   flex-direction:column;
   align-items:center;
 }
-
-/* Container sizing */
 .site-header, main, .site-footer {
   width:100%;
   max-width:var(--max-width);
 }
 
-/* Accessibility helper */
 .sr-only{
   position: absolute !important;
   height: 1px; width: 1px;
@@ -55,7 +48,7 @@ body{
   white-space: nowrap;
 }
 
-/* Header Top: brand and utilities */
+
 .header-top{
   display:flex;
   align-items:center;
@@ -94,7 +87,7 @@ body{
   color:var(--color-muted);
 }
 
-/* Header utilities */
+
 .header-utilities{
   display:flex;
   align-items:center;
@@ -122,7 +115,7 @@ body{
   text-decoration:underline;
 }
 
-/* Language selector */
+
 .lang-select select{
   padding:0.45rem 0.6rem;
   border-radius:8px;
@@ -131,7 +124,6 @@ body{
   color:var(--color-heading);
 }
 
-/* Navigation */
 .main-nav{
   display:flex;
   align-items:center;
@@ -165,7 +157,7 @@ body{
   box-shadow:var(--shadow-sm);
 }
 
-/* Buttons */
+
 .btn-primary{
   background:var(--color-primary);
   color:#fff;
@@ -202,14 +194,14 @@ body{
   box-shadow:var(--shadow-sm);
 }
 
-/* Actions wrapper */
+
 .nav-actions{
   display:flex;
   gap:0.6rem;
   align-items:center;
 }
 
-/* Hero */
+
 .hero{
   margin-top:1rem;
   display:grid;
@@ -231,7 +223,7 @@ body{
   display:block;
 }
 
-/* Services cards */
+
 .services .cards{
   margin-top:1rem;
   display:grid;
@@ -257,7 +249,7 @@ body{
 }
 .card-link:hover{ text-decoration:underline; }
 
-/* Book section */
+
 .book-section{ margin-top:1.25rem; }
 .book-card{
   margin-top:0.75rem;
@@ -271,22 +263,20 @@ body{
   gap:1rem;
 }
 
-/* Footer */
+
 .site-footer{
   margin-top:2rem;
   padding:1rem;
   text-align:center;
   color:var(--color-muted);
 }
-
-/* Small screens: mobile-first responsive rules */
 @media (max-width: 1024px){
   :root{ --max-width:900px; }
   .hero{ grid-template-columns: 1fr 320px; }
   .services .cards{ grid-template-columns: repeat(2,1fr); }
 }
 
-/* Mobile-specific (375px) */
+
 @media (max-width: 375px){
   body{ padding:1rem; }
   :root{ --max-width:100%; }
@@ -297,7 +287,7 @@ body{
   .services .cards{ grid-template-columns: 1fr; }
   .book-card{ flex-direction:column; align-items:flex-start; gap:0.5rem; }
 
-  /* Mobile nav: use checkbox toggle */
+ 
   .nav-toggle{ display:none; }
   .nav-toggle-label{
     display:inline-flex;
@@ -336,12 +326,12 @@ body{
   .nav-toggle:checked + .nav-toggle-label span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
 }
 
-/* Focus styles for keyboard users */
+
 a:focus, button:focus, select:focus{
   outline: none;
   box-shadow: var(--focus-outline);
   border-radius:8px;
 }
 
-/* Small visual tweaks */
+
 a{ transition: color var(--transition), transform var(--transition); }
